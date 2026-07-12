@@ -44,7 +44,13 @@ grammar tracks the reference implementation; breaking changes bump the spec.
 
 - **Evaluation harness & results** — the companion `workshop-gating-eval`
   repository (reproducibility artifact for §9 of the paper).
-- **Paper** — published on Zenodo (CC-BY-4.0).
+- **Paper** — published on Zenodo (CC-BY-4.0), DOI
+  [10.5281/zenodo.21317995](https://doi.org/10.5281/zenodo.21317995).
+
+## Citation
+
+Aligba, S. (2026). *Trustworthy Video at Machine Scale: An Artifact Authority
+Model for AI-Authored Video.* Zenodo. https://doi.org/10.5281/zenodo.21317995
 
 ## License
 
