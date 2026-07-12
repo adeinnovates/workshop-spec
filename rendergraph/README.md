@@ -37,7 +37,7 @@ frames). This directory publishes the v1 schema for independent adoption.
 
 ```
 RenderGraph
-├── version            string           schema version, e.g. "1.2"
+├── version            string           schema version, "rendergraph.v1"
 ├── meta               RenderGraphMeta  title, dimensions, fps, theme, mood, audio, post-processing
 ├── timeline           SceneItem[]      ordered scenes (start = absolute seconds)
 │   └── SceneItem

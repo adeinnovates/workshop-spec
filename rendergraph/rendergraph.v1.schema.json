@@ -9,8 +9,8 @@
   "properties": {
     "version": {
       "type": "string",
-      "description": "Schema version string, e.g. \"1\", \"1.2\". Consumers should treat unknown minor additions as non-breaking.",
-      "examples": ["1", "1.2"]
+      "description": "Schema version string. The reference compiler emits \"rendergraph.v1\". Consumers should treat unknown minor additions as non-breaking.",
+      "examples": ["rendergraph.v1"]
     },
     "meta": { "$ref": "#/$defs/RenderGraphMeta" },
     "timeline": {
